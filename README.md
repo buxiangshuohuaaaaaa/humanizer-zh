@@ -38,3 +38,7 @@
 ## License
 
 MIT
+
+## 开源参考
+
+[中文润色的开源项目与复用方式](docs/open-source-reuse.md)
